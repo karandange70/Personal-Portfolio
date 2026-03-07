@@ -2,22 +2,24 @@ pipeline {
     agent any
 
     stages {
-        stage('Clone') {
-            steps {
-                git 'https://github.com/karandange70/Personal-Portfolio.git'
-            }
-        }
 
         stage('Build') {
             steps {
-                echo "Portfolio website build step"
+                echo "Building portfolio website"
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo "Testing portfolio website"
             }
         }
 
         stage('Deploy') {
             steps {
-                bat 'echo Deploying website'
+                echo "Deploying portfolio website"
             }
         }
+
     }
 }
