@@ -4,19 +4,19 @@ pipeline {
     stages {
         stage('Clone') {
             steps {
-                echo 'Cloning repository'
+                git 'https://github.com/karandange70/Personal-Portfolio.git'
             }
         }
 
         stage('Build') {
             steps {
-                echo 'Building project'
+                echo "Portfolio website build step"
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Deploying project'
+                bat 'echo Deploying website'
             }
         }
     }
